@@ -1,0 +1,20 @@
+[project]
+name = "factorio-blueprint-linter"
+version = "0.1.0"
+description = "Static circuit checks for Factorio 2.0 to 2.1 blueprints"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "factorio-draftsman>=4.0.1,<5",
+    "networkx>=3.4,<4",
+]
+
+[project.scripts]
+fbl = "factorio_blueprint_linter.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[build-system]
+requires = ["uv_build>=0.9.21,<0.10"]
+build-backend = "uv_build"
